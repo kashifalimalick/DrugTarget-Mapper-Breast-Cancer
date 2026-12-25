@@ -1,0 +1,6 @@
+gene_symbol,drug_name,stage,stage_score,indication
+ESR1,Tamoxifen,Approved,1.0,Example record; verify indication and context.
+ESR1,Fulvestrant,Approved,1.0,Example record; verify indication and context.
+ERBB2,Trastuzumab,Approved,1.0,Example record; verify indication and context.
+ERBB2,Lapatinib,Approved,1.0,Example record; verify indication and context.
+PIK3CA,Alpelisib,Approved,1.0,Example record; verify indication and context.
