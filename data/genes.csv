@@ -1,0 +1,6 @@
+gene_symbol,protein_name,association_score,disease,description
+BRCA1,BRCA1 DNA repair associated,0.91,Breast cancer,Involved in DNA damage repair.
+BRCA2,BRCA2 DNA repair associated,0.89,Breast cancer,Involved in DNA damage repair.
+ESR1,Estrogen receptor 1,0.87,Breast cancer,Encodes estrogen receptor alpha.
+ERBB2,Receptor tyrosine kinase erbB-2,0.9,Breast cancer,Encodes the HER2 receptor.
+PIK3CA,PI3K catalytic subunit alpha,0.84,Breast cancer,Encodes a component of PI3K signalling.
